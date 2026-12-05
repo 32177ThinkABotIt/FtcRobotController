@@ -21,4 +21,8 @@ public class Transfer {
             transferMotor.setPower(Math.max(-1.0, Math.min(1.0, power)) - transferMotor.getPower());
         }
     }
+    public void autopower(double power) {
+            // Limits power value to between -1 and 1
+            transferMotor.setPower(Math.max(-1.0, Math.min(1.0, power)) - transferMotor.getPower());
+    }
 }

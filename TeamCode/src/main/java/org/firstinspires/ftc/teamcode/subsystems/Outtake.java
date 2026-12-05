@@ -20,4 +20,8 @@ public class Outtake {
             outtakeMotor.setPower(Math.max(-1.0, Math.min(1.0, power)) - outtakeMotor.getPower());
         }
     }
+    public void autopower(double power) {
+            // Limits power value to between -1 and 1
+            outtakeMotor.setPower(Math.max(-1.0, Math.min(1.0, power)) - outtakeMotor.getPower());
+    }
 }

@@ -25,4 +25,10 @@ public class RobotThink {
         outtake = new Outtake(hardwareMap);
         flowerattacker = new FlowerAttacker(hardwareMap);
     }
+
+    public void disableAll() {
+        intake.autopower(0);
+        outtake.autopower(0);
+        transfer.autopower(0);
+    }
 }
